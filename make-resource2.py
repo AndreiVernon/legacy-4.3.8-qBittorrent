@@ -57,7 +57,8 @@ for f in files:
             print('adding ' + f)
             break
             
-IconFiles = list() if not args.iconsDir else [f for f in glob.glob(os.path.join(args.iconsDir, '*'))]
+# include subfolders too (e.g. icons/dark/ for dark-mode-only icons)
+IconFiles = list() if not args.iconsDir else sorted(f for f in glob.glob(os.path.join(args.iconsDir, '**', '*'), recursive=True) if os.path.isfile(f))
 print(IconFiles)
 
 with open('resources.qrc', 'w') as rcc:
@@ -67,7 +68,7 @@ with open('resources.qrc', 'w') as rcc:
     rcc.write('\t</qresource>\n')
     rcc.write('\t<qresource>\n')
     rcc.write('\t\t<file alias=\'stylesheet.qss\'>%s</file>\n' % (os.path.join(args.baseDir, args.style)))
-    rcc.writelines(['\t\t<file alias=\'icons\\%s\'>%s</file>\n' % (os.path.split(x)[1], x) for x in IconFiles])
+    rcc.writelines(['\t\t<file alias=\'icons/%s\'>%s</file>\n' % (os.path.relpath(x, args.iconsDir).replace(os.sep, '/'), x) for x in IconFiles])
     if config_file:
         rcc.write('\t\t<file alias=\'config.json\'>%s</file>\n' % (config_file))
     rcc.write('\t</qresource>\n')
