@@ -8,3 +8,29 @@ CategoryFilterWidget::item,
 TagFilterWidget::item {
   height: 20px;
 }
+
+/* Selection: Windows Explorer / Qt5 windowsvista colors (as in qBittorrent 4.3.8 on Win10) */
+QTreeView,
+QListView,
+QTableView {
+  selection-background-color: #CCE8FF;
+  selection-color: #000000;
+}
+
+QTreeView::item:selected,
+QListView::item:selected,
+QTableView::item:selected {
+  background-color: #CCE8FF;
+}
+
+QTreeView::item:selected:!active,
+QListView::item:selected:!active,
+QTableView::item:selected:!active {
+  background-color: #D9D9D9;
+}
+
+QTreeView::item:hover:!selected,
+QListView::item:hover:!selected,
+QTableView::item:hover:!selected {
+  background-color: #E5F3FF;
+}
