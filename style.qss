@@ -9,24 +9,19 @@ TagFilterWidget::item {
   height: 20px;
 }
 
-/* Selection: Windows Explorer / Qt5 windowsvista colors (as in qBittorrent 4.3.8 on Win10) */
+/* Selection: Windows Explorer / Qt5 windowsvista colors (as in qBittorrent 4.3.8 on Win10).
+   No selection-color and no ::item:selected rules, so the base style draws selected rows
+   with each row's own text colour (the torrent state colour), as 4.3.8 did. */
 QTreeView,
 QListView,
 QTableView {
   selection-background-color: #CCE8FF;
-  selection-color: #000000;
 }
 
-QTreeView::item:selected,
-QListView::item:selected,
-QTableView::item:selected {
-  background-color: #CCE8FF;
-}
-
-QTreeView::item:selected:!active,
-QListView::item:selected:!active,
-QTableView::item:selected:!active {
-  background-color: #D9D9D9;
+QTreeView:!active,
+QListView:!active,
+QTableView:!active {
+  selection-background-color: #D9D9D9;
 }
 
 QTreeView::item:hover:!selected,
