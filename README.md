@@ -14,7 +14,7 @@ Bring back the look of qBittorrent 4.3.8 in qBittorrent 5.x as a theme!
 
 This is a fork of [Bluewave2/legacy-4.3.8-qBittorrent](https://github.com/Bluewave2/legacy-4.3.8-qBittorrent). Selected rows use the light blue Windows Explorer highlight, so the coloured status text (downloading, seeding, paused and so on) stays readable, and the colours and icons are taken from qBittorrent 4.3.8's source code.
 ********************************
-![image](https://github.com/Bluewave2/legacy-4.3.8-qBittorrent/assets/83724034/bda56bc5-e652-4f5d-8ec3-64d123182060)
+![qBittorrent 5.2.3 with the legacy 4.3.8 theme](screenshot.png)
 
 ## How to use
 1. Download the **.qbtheme** file with the link above (older versions are under [releases](https://github.com/AndreiVernon/legacy-4.3.8-qBittorrent/releases))
@@ -34,7 +34,8 @@ This style only has a light mode, so qBittorrent stays light even when Windows i
 ## Changelog
 ### v2.0
 First release of this fork, based on Bluewave2's v1.20.
-- Selected rows use the Windows Explorer colours (light blue, or grey when the list isn't focused), so the torrent state colours stay readable
+- Selected rows use the Windows Explorer colours (light blue, or grey when the list isn't focused)
+- Selected rows keep their torrent state colour (green for downloading, red for errors and so on), as in 4.3.8
 - Torrent states the theme didn't cover (queued, checking, forced, downloading metadata) now use their 4.3.8 colours instead of the modern ones
 - 4.3.8's log colours, progress bar colour and dark mode colours
 - Icons that didn't come from 4.3.8 are replaced with the 4.3.8 ones: reannounce, refresh, search plugins, RSS, speed chart and the loading animation
