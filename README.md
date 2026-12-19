@@ -5,33 +5,44 @@
 </p>
 
 # legacy-4.3.8-qBittorrent theme
-![GitHub release (with filter)](https://img.shields.io/github/v/release/Bluewave2/legacy-4.3.8-qbittorrent?style=for-the-badge)
-![GitHub all releases](https://img.shields.io/github/downloads/Bluewave2/legacy-4.3.8-qbittorrent/total?style=for-the-badge&color=blue)
-![GitHub issues](https://img.shields.io/github/issues/Bluewave2/legacy-4.3.8-qbittorrent?style=for-the-badge&color=red)
-![GitHub Workflow Status (with event)](https://img.shields.io/github/actions/workflow/status/Bluewave2/legacy-4.3.8-qBittorrent/download-button.yml?style=for-the-badge&label=Build)
-![GitHub Repo stars](https://img.shields.io/github/stars/Bluewave2/legacy-4.3.8-qBittorrent?style=for-the-badge)
 
+<!-- BEGIN LATEST DOWNLOAD LINK -->
+**[Download latest](https://github.com/AndreiVernon/legacy-4.3.8-qBittorrent/releases/download/v2.0/legacy-4.3.8-qBittorrent-vernon-v2.0.qbtheme)**
+<!-- END LATEST DOWNLOAD LINK -->
 
+Bring back the look of qBittorrent 4.3.8 in qBittorrent 5.x as a theme!
 
-
-Bring back the look of qBittorrent 4.3.8 in the new 5.0.0 as a theme!
+This is a fork of [Bluewave2/legacy-4.3.8-qBittorrent](https://github.com/Bluewave2/legacy-4.3.8-qBittorrent). Selected rows use the light blue Windows Explorer highlight, so the coloured status text (downloading, seeding, paused and so on) stays readable, and the colours and icons are taken from qBittorrent 4.3.8's source code.
 ********************************
 ![image](https://github.com/Bluewave2/legacy-4.3.8-qBittorrent/assets/83724034/bda56bc5-e652-4f5d-8ec3-64d123182060)
-## Download
-
-
-<!-- BEGIN LATEST DOWNLOAD BUTTON -->
-[![Download .qbtheme](https://custom-icon-badges.demolab.com/badge/-Download-blue?style=for-the-badge&logo=download&logoColor=white "Download .qbtheme")](https://github.com/Bluewave2/legacy-4.3.8-qBittorrent/releases/download/v1.20/legacy-4.3.8-qBittorrent-bluewave2-v1.20.qbtheme)
-<!-- END LATEST DOWNLOAD BUTTON -->
 
 ## How to use
-1. Click the download button above (or click on [releases](https://github.com/Bluewave2/legacy-4.3.8-qBittorrent/releases)) to download the **.qbtheme** file
-2. Save the **.qbtheme** file to a permanent location (such as **%appdata%\qBittorrent** on Windows)
-3. Add it as a [custom UI theme](https://github.com/qbittorrent/qBittorrent/wiki/How-to-use-custom-UI-themes) in qBittorrent
+1. Download the **.qbtheme** file with the link above (older versions are under [releases](https://github.com/AndreiVernon/legacy-4.3.8-qBittorrent/releases))
+2. Save the **.qbtheme** file to a permanent location (such as **%appdata%\qBittorrent** on Windows). qBittorrent loads it from there every time it starts
+3. Add it as a [custom UI theme](https://github.com/qbittorrent/qBittorrent/wiki/How-to-use-custom-UI-themes) in qBittorrent (**Tools > Options > Behavior > Use custom UI Theme**)
 4. Restart qBittorrent and enjoy your new theme
 
+### Tip: the old Windows widget style
+On Windows 11, qBittorrent 5.x uses Qt 6's Windows 11 style (Windows 10 already gets the old style) for scroll bars, buttons, tabs and check boxes, and a theme can't change that. For the 4.3.8 look there too, start qBittorrent with `-style windowsvista`, for example by adding it to the end of the Target field in your qBittorrent shortcut (right-click the shortcut > Properties):
+
+```
+"C:\Program Files\qBittorrent\qbittorrent.exe" -style windowsvista
+```
+
+This style only has a light mode, so qBittorrent stays light even when Windows is set to dark. The flag only applies when qBittorrent is started from that shortcut, so starting it at login or by opening a .torrent file still uses the Windows 11 style.
+
+## Changelog
+### v2.0
+First release of this fork, based on Bluewave2's v1.20.
+- Selected rows use the Windows Explorer colours (light blue, or grey when the list isn't focused), so the torrent state colours stay readable
+- Torrent states the theme didn't cover (queued, checking, forced, downloading metadata) now use their 4.3.8 colours instead of the modern ones
+- 4.3.8's log colours, progress bar colour and dark mode colours
+- Icons that didn't come from 4.3.8 are replaced with the 4.3.8 ones: reannounce, refresh, search plugins, RSS, speed chart and the loading animation
+- Added 4.3.8's icons for pause session, the window and tray logos, and RSS articles
+
 ## Based on
-https://github.com/FoxInFlame/legacy-qBittorrent
+- [Bluewave2/legacy-4.3.8-qBittorrent](https://github.com/Bluewave2/legacy-4.3.8-qBittorrent), the theme this fork builds on
+- [FoxInFlame/legacy-qBittorrent](https://github.com/FoxInFlame/legacy-qBittorrent), which Bluewave2's theme is based on
 
 ## Support the project
 - ⭐️ Star on GitHub
@@ -39,4 +50,4 @@ https://github.com/FoxInFlame/legacy-qBittorrent
 - 😋 Spread the word!
 
 ------------------------------------------
-Bluewave2 - 2023
+AndreiVernon - 2026, based on Bluewave2's theme (2023)
